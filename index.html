@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eden Kirk | Tattoo Artist & Creative</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Pirata+One&family=Nosifer&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated background elements -->
+    <div class="floating-elements">
+        <div class="spiral spiral-1"></div>
+        <div class="spiral spiral-2"></div>
+        <div class="spiral spiral-3"></div>
+        <div class="star star-1">✦</div>
+        <div class="star star-2">✦</div>
+        <div class="star star-3">✦</div>
+        <div class="star star-4">✦</div>
+        <div class="ink-splatter splatter-1"></div>
+        <div class="ink-splatter splatter-2"></div>
+        <div class="line-accent accent-1"></div>
+        <div class="line-accent accent-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">EK</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Work</a></li>
+                <li><a href="#experience" class="nav-link">Journey</a></li>
+                <li><a href="#contact" class="nav-link">Connect</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch" data-text="Eden Kirk">Eden Kirk</h1>
+                <p class="subtitle">Tattoo Artist & Creative</p>
+                <div class="hero-tagline">
+                    <span class="tagline-word">Innovative</span>
+                    <span class="tagline-divider">•</span>
+                    <span class="tagline-word">Artsy</span>
+                    <span class="tagline-divider">•</span>
+                    <span class="tagline-word">Bold</span>
+                </div>
+                <a href="#contact" class="cta-button">Get Inked</a>
+            </div>
+            <div class="hero-illustration">
+                <svg viewBox="0 0 400 400" class="hero-svg">
+                    <!-- Tattoo Machine Illustration - More Realistic -->
+                    <g class="tattoo-machine">
+                        <!-- Top frame/armature bar -->
+                        <rect x="175" y="100" width="50" height="8" rx="2" fill="#9d4edd" opacity="0.8"/>
+                        
+                        <!-- Coil wraps (dual coils) -->
+                        <g class="coil-wrap coil-left">
+                            <rect x="165" y="110" width="30" height="35" rx="3" fill="none" stroke="#c77dff" stroke-width="2.5"/>
+                            <line x1="170" y1="115" x2="190" y2="115" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="170" y1="120" x2="190" y2="120" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="170" y1="125" x2="190" y2="125" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="170" y1="130" x2="190" y2="130" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="170" y1="135" x2="190" y2="135" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="170" y1="140" x2="190" y2="140" stroke="#9d4edd" stroke-width="1"/>
+                            <circle cx="180" cy="127" r="8" fill="none" stroke="#e0aaff" stroke-width="2" class="coil-core"/>
+                        </g>
+                        
+                        <g class="coil-wrap coil-right">
+                            <rect x="205" y="110" width="30" height="35" rx="3" fill="none" stroke="#c77dff" stroke-width="2.5"/>
+                            <line x1="210" y1="115" x2="230" y2="115" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="210" y1="120" x2="230" y2="120" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="210" y1="125" x2="230" y2="125" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="210" y1="130" x2="230" y2="130" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="210" y1="135" x2="230" y2="135" stroke="#9d4edd" stroke-width="1"/>
+                            <line x1="210" y1="140" x2="230" y2="140" stroke="#9d4edd" stroke-width="1"/>
+                            <circle cx="220" cy="127" r="8" fill="none" stroke="#e0aaff" stroke-width="2" class="coil-core"/>
+                        </g>
+                        
+                        <!-- Connecting springs/bars -->
+                        <line x1="180" y1="145" x2="185" y2="165" stroke="#c77dff" stroke-width="2" class="spring-left"/>
+                        <line x1="220" y1="145" x2="215" y2="165" stroke="#c77dff" stroke-width="2" class="spring-right"/>
+                        
+                        <!-- Main body/frame -->
+                        <rect x="170" y="165" width="60" height="45" rx="4" fill="#1a1a1a" stroke="#9d4edd" stroke-width="2.5" class="machine-frame"/>
+                        <rect x="175" y="170" width="50" height="15" rx="2" fill="#9d4edd" opacity="0.3"/>
+                        
+                        <!-- Adjustment screws -->
+                        <circle cx="180" cy="175" r="3" fill="#c77dff"/>
+                        <circle cx="220" cy="175" r="3" fill="#c77dff"/>
+                        
+                        <!-- Tube/grip section -->
+                        <rect x="192" y="210" width="16" height="70" rx="2" fill="none" stroke="#c77dff" stroke-width="2.5" class="grip-tube"/>
+                        <line x1="195" y1="220" x2="205" y2="220" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        <line x1="195" y1="230" x2="205" y2="230" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        <line x1="195" y1="240" x2="205" y2="240" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        <line x1="195" y1="250" x2="205" y2="250" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        <line x1="195" y1="260" x2="205" y2="260" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        <line x1="195" y1="270" x2="205" y2="270" stroke="#9d4edd" stroke-width="1.5" opacity="0.6"/>
+                        
+                        <!-- Needle tip section -->
+                        <line x1="200" y1="280" x2="200" y2="295" stroke="#e0aaff" stroke-width="3" class="needle-tip-casing"/>
+                        <line x1="200" y1="295" x2="200" y2="310" stroke="#c77dff" stroke-width="2" class="needle-actual"/>
+                        
+                        <!-- Power cord -->
+                        <path d="M 230 180 Q 260 185 270 195 Q 280 205 285 215" fill="none" stroke="#9d4edd" stroke-width="2.5" opacity="0.7"/>
+                        
+                        <!-- Animated ink drops (more visible) -->
+                        <circle cx="185" cy="320" r="5" fill="#c77dff" class="ink-drop drop-1"/>
+                        <circle cx="200" cy="330" r="6" fill="#9d4edd" class="ink-drop drop-2"/>
+                        <circle cx="215" cy="325" r="5" fill="#e0aaff" class="ink-drop drop-3"/>
+                        
+                        <!-- Tattoo effect on "skin" -->
+                        <ellipse cx="200" cy="350" rx="60" ry="15" fill="#9d4edd" opacity="0.1" class="skin-area"/>
+                        <path d="M 185 345 Q 195 340 200 342 T 215 345" stroke="#c77dff" stroke-width="2" fill="none" opacity="0.6" class="tattoo-line"/>
+                        
+                        <!-- Decorative frame corners -->
+                        <path d="M 100 80 L 100 100 M 100 80 L 120 80" stroke="#9d4edd" stroke-width="2"/>
+                        <path d="M 300 80 L 300 100 M 300 80 L 280 80" stroke="#9d4edd" stroke-width="2"/>
+                        <path d="M 100 320 L 100 340 M 100 340 L 120 340" stroke="#9d4edd" stroke-width="2"/>
+                        <path d="M 300 320 L 300 340 M 300 340 L 280 340" stroke="#9d4edd" stroke-width="2"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="profile-photo">
+                            <img src="images/eden.jpg" alt="Eden Kirk">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="lead">Turning skin into stories, one tattoo at a time.</p>
+                    <p>I'm an aspiring tattoo artist with a passion for pushing creative boundaries. Currently working as an apprentice, I'm on a journey to master the art of permanent expression and bring unique visions to life.</p>
+                    <p>My background in fine dining and hospitality has shaped my approach to artistry—every client interaction is an opportunity to create something meaningful, and every piece is crafted with meticulous attention to detail.</p>
+                    <p>I believe in the power of art to transform, inspire, and tell stories that words cannot capture. Whether it's a delicate line work or bold statement piece, I approach each design with fresh eyes and innovative thinking.</p>
+                    <div class="skills-list">
+                        <div class="skill-tag">Line Work</div>
+                        <div class="skill-tag">Flash Designs</div>
+                        <div class="skill-tag">Custom Pieces</div>
+                        <div class="skill-tag">Client Collaboration</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Work</h2>
+                <div class="title-underline"></div>
+            </div>
+            <p class="gallery-subtitle">Exploring the art of ink and expression</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="flash">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <path d="M 150 100 L 180 160 L 150 220 L 120 160 Z" fill="none" stroke="#9d4edd" stroke-width="2"/>
+                            <circle cx="150" cy="160" r="30" fill="none" stroke="#c77dff" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Flash Design</p>
+                </div>
+                <div class="gallery-item" data-category="line-art">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <path d="M 150 80 Q 100 150 150 220 Q 200 150 150 80" fill="none" stroke="#e0aaff" stroke-width="2"/>
+                            <circle cx="150" cy="150" r="5" fill="#c77dff"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Line Art</p>
+                </div>
+                <div class="gallery-item" data-category="botanical">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <path d="M 150 100 L 150 250" stroke="#9d4edd" stroke-width="2"/>
+                            <circle cx="150" cy="100" r="15" fill="none" stroke="#c77dff" stroke-width="2"/>
+                            <path d="M 130 220 Q 150 240 170 220" fill="none" stroke="#e0aaff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Botanical</p>
+                </div>
+                <div class="gallery-item" data-category="geometric">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <circle cx="150" cy="200" r="60" fill="none" stroke="#9d4edd" stroke-width="2"/>
+                            <path d="M 150 140 L 150 260 M 90 200 L 210 200" stroke="#c77dff" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Geometric</p>
+                </div>
+                <div class="gallery-item" data-category="custom">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <path d="M 100 150 Q 150 100 200 150 Q 150 200 100 150" fill="none" stroke="#e0aaff" stroke-width="2"/>
+                            <circle cx="130" cy="140" r="3" fill="#c77dff"/>
+                            <circle cx="170" cy="140" r="3" fill="#c77dff"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Custom Design</p>
+                </div>
+                <div class="gallery-item" data-category="minimalist">
+                    <div class="gallery-placeholder">
+                        <svg viewBox="0 0 300 400">
+                            <rect width="300" height="400" fill="#1a1a1a"/>
+                            <path d="M 150 120 L 120 180 L 180 180 Z" fill="none" stroke="#9d4edd" stroke-width="2"/>
+                            <circle cx="150" cy="220" r="25" fill="none" stroke="#c77dff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p class="gallery-title">Minimalist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Journey</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Present</div>
+                        <h3 class="timeline-title">Tattoo Apprentice</h3>
+                        <p class="timeline-location">Mount Vernon, Ohio</p>
+                        <p class="timeline-description">Honing my craft under experienced artists, learning technique, safety, and the art of bringing visions to life on skin.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 - Present</div>
+                        <h3 class="timeline-title">Barback</h3>
+                        <p class="timeline-location">The Alcove Restaurant • Mount Vernon, Ohio</p>
+                        <p class="timeline-description">Fine dining service in a fast-paced environment, developing precision, attention to detail, and the ability to thrive under pressure.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3 class="timeline-title">Hostess</h3>
+                        <p class="timeline-location">Danbury Senior Living • Mount Vernon, Ohio</p>
+                        <p class="timeline-description">Creating welcoming experiences and building meaningful connections with residents and their families.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2023</div>
+                        <h3 class="timeline-title">Hostess</h3>
+                        <p class="timeline-location">Mazza's Italian Restaurant • Mount Vernon, Ohio</p>
+                        <p class="timeline-description">Four years of hospitality experience, mastering customer service and the art of making every guest feel valued.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <p class="contact-lead">Ready to bring your vision to life?</p>
+                    <p>I'm always excited to discuss new projects and creative ideas. Whether you have a specific design in mind or want to collaborate on something unique, let's start a conversation.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <span>edenkirk@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Mount Vernon, Ohio</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Tell me about your tattoo idea..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Eden Kirk. Crafted with creativity and care.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3 class="modal-category-title"></h3>
+            <div class="modal-gallery-grid">
+                <!-- Images will be dynamically loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
